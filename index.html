@@ -2,18 +2,19 @@
 <!--
   GAGANA PURUSHOTHAM — Beauty Creator Portfolio (single-page site)
 
-  HOW TO FINISH BEFORE PUBLISHING
-  1. Create a folder named "images" next to this file and drop in the photos below
-     (any .jpg; keep the exact file names, or change the data-src values in the HTML):
-       images/gagana-portrait.jpg      hero portrait
-       images/gagana-about.jpg         about-section photo
-       images/roopsevas-1.jpg  roopsevas-2.jpg
-       images/nailed-it-1.jpg  nailed-it-2.jpg
-       images/marine-dew-1.jpg marine-dew-2.jpg
-     Missing images simply show a "to be added" placeholder.
-  2. Edit the CONFIG block at the bottom of this file: email, WhatsApp number,
-     follower count, collaboration count.
-  3. Optional: add Reel links in the "Previous work" cards (search for "reel-link").
+  FILE SETUP
+  All photos sit in the SAME folder as this file (no "images" folder).
+  File names must match exactly, including capital letters and .jpg / .jpeg:
+    gagana-portrait.jpg      hero portrait
+    gagana-about.jpg         about-section photo
+    roopsevas-1.jpg  roopsevas-2.jpg
+    nailed-it-1.jpg  gagana-nailsimage.jpeg
+    marine-dew-1.jpg marine-dew-2.jpg
+    Arlee_Orginics.jpeg  Arlee_Orginics2.jpeg
+  Missing images simply show a "to be added" placeholder.
+
+  To change follower count, collaboration count, email or WhatsApp,
+  edit the CONFIG block at the bottom of this file.
 -->
 <html lang="en">
 <head>
@@ -196,7 +197,7 @@ dialog figcaption{color:#F4EBDD;text-align:center;font-size:14px;letter-spacing:
         <a class="btn btn-ghost" href="#work">See previous work</a>
       </div>
     </div>
-    <div class="arch photo" data-src="images/gagana-portrait.jpg" data-alt="Portrait of Gagana Purushotham">
+    <div class="arch photo" data-src="gagana-portrait.jpg" data-alt="Portrait of Gagana Purushotham">
       <div class="slot"><span>Portrait photo<br>to be added</span></div>
     </div>
   </div>
@@ -204,7 +205,7 @@ dialog figcaption{color:#F4EBDD;text-align:center;font-size:14px;letter-spacing:
 
 <section id="about">
   <div class="wrap about">
-    <div class="photo reveal" data-src="images/gagana-about.jpg" data-alt="Gagana Purushotham">
+    <div class="photo reveal" data-src="gagana-about.jpg" data-alt="Gagana Purushotham">
       <div class="slot"><span>Photo<br>to be added</span></div>
     </div>
     <div class="reveal">
@@ -244,10 +245,10 @@ dialog figcaption{color:#F4EBDD;text-align:center;font-size:14px;letter-spacing:
     <div class="reveal">
       <div class="eyebrow">Previous Work</div>
       <h2>Brands I’ve worked with</h2>
-      <p class="lead">Three completed collaborations. Select an image to view it larger.</p>
+      <p class="lead">Four completed collaborations. Select an image to view it larger.</p>
     </div>
 
-   <article class="project reveal">
+    <article class="project reveal">
       <div>
         <div class="idx">01</div>
         <h3>Roopsevas</h3>
@@ -349,10 +350,10 @@ dialog figcaption{color:#F4EBDD;text-align:center;font-size:14px;letter-spacing:
 <script>
 /* ---------- EDIT THESE BEFORE PUBLISHING ---------- */
 const CONFIG = {
-  followers: 780,          // update when her follower count changes
-  collabs: 3,              // update as she completes more collaborations
-  email: "",               // e.g. "gagana@example.com"
-  whatsapp: ""             // digits with country code, e.g. "919XXXXXXXXX"
+  followers: 780,                          // update when her follower count changes
+  collabs: 4,                              // update as she completes more collaborations
+  email: "gaganapurushothom@gmail.com",    // makes the Email card clickable
+  whatsapp: "918197353827"                 // digits with country code (91 = India)
 };
 /* -------------------------------------------------- */
 
